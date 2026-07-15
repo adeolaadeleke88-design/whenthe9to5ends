@@ -249,22 +249,41 @@ export default function ResultMagnet({ onFinished }) {
           </p>
 
           <div style={{ background: colors.navy, borderRadius: 3, padding: "22px 20px", textAlign: "center", marginBottom: 18 }}>
-            <p style={{ color: colors.paper, fontFamily: fonts.body, fontSize: 13.5, lineHeight: 1.6, margin: "0 0 14px" }}>
-              Want the full 30-day structure, worksheets and all, laid out for you?
+            <p style={{ color: colors.paper, fontFamily: fonts.body, fontSize: 13.5, lineHeight: 1.6, margin: "0 0 16px" }}>
+              Want more than the plan on this screen? Pick what fits right now.
             </p>
-            <a
-              className="gumroad-button"
-              href="https://whenthe9to5endss.gumroad.com/l/aaumhe"
-              target="_blank"
-              rel="noreferrer"
-              style={{
-                display: "inline-block", color: colors.gold, fontFamily: fonts.body,
-                fontSize: 13, letterSpacing: "0.03em", borderBottom: `1px solid ${colors.gold}`,
-                paddingBottom: 2, textDecoration: "none",
-              }}
-            >
-              See the 30-Day Reset Plan on Gumroad
-            </a>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
+              <a
+                className="gumroad-button"
+                href="https://whenthe9to5endss.gumroad.com/l/aaumhe"
+                target="_blank"
+                rel="noreferrer"
+                style={{
+                  flex: "1 1 160px", maxWidth: 220,
+                  display: "block", color: colors.ink, fontFamily: fonts.body,
+                  fontSize: 12.5, lineHeight: 1.4, textDecoration: "none",
+                  background: colors.paper, borderRadius: 3, padding: "12px 10px",
+                }}
+              >
+                <span style={{ display: "block", fontWeight: 600, marginBottom: 3 }}>30-Day Reset Plan</span>
+                <span style={{ color: colors.muted }}>The quick structure</span>
+              </a>
+              <a
+                className="gumroad-button"
+                href="https://whenthe9to5endss.gumroad.com/l/ntwxho"
+                target="_blank"
+                rel="noreferrer"
+                style={{
+                  flex: "1 1 160px", maxWidth: 220,
+                  display: "block", color: colors.ink, fontFamily: fonts.body,
+                  fontSize: 12.5, lineHeight: 1.4, textDecoration: "none",
+                  background: colors.gold, borderRadius: 3, padding: "12px 10px",
+                }}
+              >
+                <span style={{ display: "block", fontWeight: 600, marginBottom: 3 }}>Practical Guide</span>
+                <span style={{ color: "#4a3a10" }}>The deeper version, worksheets included</span>
+              </a>
+            </div>
           </div>
 
           <div style={{ textAlign: "center" }}>
